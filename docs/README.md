@@ -1,0 +1,17 @@
+# Yapi.net — User guides / Kullanıcı rehberleri
+
+- [Türkçe](tr/README.md)
+- [English](en/README.md)
+- [العربية](ar/README.md)
+- [Azərbaycanca](az/README.md)
+- [Deutsch](de/README.md)
+- [עברית](he/README.md)
+- [日本語](ja/README.md)
+- [Қазақша](kk/README.md)
+- [한국어](ko/README.md)
+- [Русский](ru/README.md)
+- [ไทย](th/README.md)
+- [ئۇيغۇرچە](ug/README.md)
+- [Oʻzbekcha](uz/README.md)
+- [Tiếng Việt](vi/README.md)
+- [简体中文](zh/README.md)
